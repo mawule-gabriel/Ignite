@@ -12,3 +12,4 @@ C:\Users\mawul\RiderProjects\Assignment1\Assignment1\obj\Debug\net10.0\refint\As
 C:\Users\mawul\RiderProjects\Assignment1\Assignment1\obj\Debug\net10.0\Assignment1.pdb
 C:\Users\mawul\RiderProjects\Assignment1\Assignment1\obj\Debug\net10.0\Assignment1.genruntimeconfig.cache
 C:\Users\mawul\RiderProjects\Assignment1\Assignment1\obj\Debug\net10.0\ref\Assignment1.dll
+C:\Users\mawul\RiderProjects\Assignment1\Assignment1\obj\Debug\net10.0\Assignment1.sourcelink.json

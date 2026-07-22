@@ -8,13 +8,19 @@ namespace Assignment1
         {
             string input = "";
 
-            while (string.IsNullOrWhiteSpace(input))
+            bool valid = false;
+
+            while (!valid)
             {
                 Console.Write(prompt);
                 input = Console.ReadLine();
 
                 if (string.IsNullOrWhiteSpace(input))
                     Console.WriteLine("Name cannot be empty. Try again.\n");
+                else if (IsAllDigits(input.Trim()))
+                    Console.WriteLine("Name cannot be just numbers. Try again.");
+                else
+                    valid = true;
             }
 
             return input;
@@ -56,6 +62,16 @@ namespace Assignment1
             }
 
             return value;
+        }
+        private static bool IsAllDigits(string s)
+        {
+            foreach (char c in s)
+            {
+                if (!char.IsDigit(c))
+                    return false;
+            }
+
+            return true;
         }
     }
 }
